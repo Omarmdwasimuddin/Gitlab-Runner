@@ -24,12 +24,12 @@ GitLab Runner হলো একটি **lightweight application (tool)**, যে�
 
 ## ৩. Runner কীভাবে কাজ করে (Workflow)
 
-১. Developer কোড push করে GitLab repository-তে
-২. `.gitlab-ci.yml` ফাইল অনুযায়ী pipeline trigger হয়
-৩. GitLab server pipeline থেকে jobs তৈরি করে, আর সেগুলো একটা **queue**-তে রাখে
-৪. Registered Runner-গুলো GitLab-কে বারবার জিজ্ঞেস করে — "আমার জন্য কোনো job আছে?"
-৫. job পেলে, Runner সেই job-টাকে তার **executor** (Docker, Shell ইত্যাদি) দিয়ে run করে
-৬. Result (success/fail/log) GitLab-কে পাঠিয়ে দেয়, যা তুমি pipeline-এর UI-তে দেখতে পাও
+##### ১. Developer কোড push করে GitLab repository-তে
+##### ২. `.gitlab-ci.yml` ফাইল অনুযায়ী pipeline trigger হয়
+##### ৩. GitLab server pipeline থেকে jobs তৈরি করে, আর সেগুলো একটা **queue**-তে রাখে
+##### ৪. Registered Runner-গুলো GitLab-কে বারবার জিজ্ঞেস করে — "আমার জন্য কোনো job আছে?"
+##### ৫. job পেলে, Runner সেই job-টাকে তার **executor** (Docker, Shell ইত্যাদি) দিয়ে run করে
+##### ৬. Result (success/fail/log) GitLab-কে পাঠিয়ে দেয়, যা তুমি pipeline-এর UI-তে দেখতে পাও
 
 ---
 
