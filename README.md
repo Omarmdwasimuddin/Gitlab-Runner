@@ -75,9 +75,9 @@ Executor বলে দেয় — Runner **কোন environment-এ** job run
 
 মূল ধাপগুলো:
 
-১. Runner application install করো (Linux/Windows/Mac/Docker)
-২. GitLab project অথবা group-এ গিয়ে **Settings > CI/CD > Runners** থেকে registration token সংগ্রহ করো
-৩. এই command চালাও:
+#### ১. Runner application install করো (Linux/Windows/Mac/Docker)
+#### ২. GitLab project অথবা group-এ গিয়ে **Settings > CI/CD > Runners** থেকে registration token সংগ্রহ করো
+#### ৩. এই command চালাও:
    ```bash
    gitlab-runner register
    ```
