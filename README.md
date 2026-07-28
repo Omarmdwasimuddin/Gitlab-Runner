@@ -1,4 +1,4 @@
-# GitLab Runner — সম্পূর্ণ ধারণা (A to Z)
+# GitLab Runner
 
 ## ১. GitLab Runner কী?
 
